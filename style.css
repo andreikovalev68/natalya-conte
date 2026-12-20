@@ -277,3 +277,5 @@ form.req{display:grid;gap:16px;padding:clamp(20px,3vw,32px);background:var(--car
 .rub-gal a:first-child{grid-column:1/-1;aspect-ratio:16/10}
 @media (max-width:900px){.rub-gal{max-width:560px}}
 @media (min-width:1001px){.rel{grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}}
+.rub-gal.two{grid-template-columns:1fr 1fr}
+.rub-gal.two a:first-child{grid-column:auto;aspect-ratio:3/4}
